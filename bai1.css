@@ -1,0 +1,32 @@
+.header {
+    width: 850px;
+    height: 97px;
+    background-color:  #dddddd;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 40px;
+    align-items: center;
+}
+.logo {
+    font-size: 32px;
+    font-weight: 700px;
+    color: blue;
+}
+
+.list_link {
+    display: flex;
+    gap: 40px;
+}
+
+.link {
+    color:  black;
+    font-size: 18px;
+    font-weight: 700px;
+    text-decoration: none;
+}
+button{
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}

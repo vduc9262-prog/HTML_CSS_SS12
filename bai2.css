@@ -1,0 +1,59 @@
+*{
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+}
+.main{
+    width: 400px;
+    height: 420px;
+    
+    border: 2px solid gray;
+    position: relative;
+    left: 200px;
+}
+.header{
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(90deg,#0d6efd,#0b5ed7) ;
+    align-items: center;
+    padding: 50px;
+}
+.header p{
+    position: relative;
+    left: 125px;
+    bottom: 60px;;
+    color: azure;
+}
+.header h1{
+    position: relative;
+    left: 20px;
+    font-size: 60px;
+}
+.heading{
+    background-color: azure;
+    padding: 25px;
+}
+.dau{
+    display: flex;
+    justify-content: space-between;
+    padding: 7px;
+}
+.ten{
+   padding: 5px;
+   background-color:rgb(238, 231, 222) ;
+   color: blue;
+   border-radius: 10px;
+}
+.mau{
+    color: blue;
+    font-weight: 700px;
+}
+button{
+    background-color: blue;
+    color: white;
+    padding: 4px;
+    border-radius: 5px;
+}
+.content{
+    color: gray;
+}

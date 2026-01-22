@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    height: 100vh;
+    background-color: red;
+}
+@media screen and (max-width: 480px) {
+    .container{
+        background-color: black;
+    }
+}
+@media screen and (min-width: 481px) and (max-width: 780px){
+    .container{
+        background-color: blue;
+    }
+}
+@media screen and (min-width:781px) and (max-width:1279px) {
+    .container{
+        background-color: aqua;
+    }
+}
+@media screen and (min-width:1280px) {
+    .container{
+        background-color: red;
+    }
+
+}
+.header{
+    height: 50px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+}
+.link{
+    color: aqua;
+    text-decoration: none;
+    padding: 10px;
+}
+.icon{
+    
+}
